@@ -1,0 +1,87 @@
+Track,Position,Run Name,Author,Seed,Total Steps,Wallclock Time (s),Score (bpb)
+10min_16mb,25,Lora TTT,samacqua,1337,13764,600.061,1.1928
+10min_16mb,25,Lora TTT,samacqua,1337,14171,2400.107,1.1928
+10min_16mb,25,Lora TTT,samacqua,1337,13782,600.047,1.1928
+10min_16mb,25,Lora TTT,samacqua,1337,13703,600.051,1.1928
+10min_16mb,29,Naive Baseline,Baseline,1337,13780,600.038,1.2244
+10min_16mb,28,fp16 Embed,Renier Velazco,1337,13692,600.008,1.2197
+10min_16mb,28,fp16 Embed,Renier Velazco,42,13722,599.992,1.2197
+10min_16mb,26,2048 seq length,Spokane Way,1337,11564,600.038,1.206
+10min_16mb,26,2048 seq length,Spokane Way,1338,11575,600.043,1.206
+10min_16mb,26,2048 seq length,Spokane Way,1339,11578,600.051,1.206
+10min_16mb,N/A,Lower LR,Nan Liu,1337,14421,599.847,1.22296644
+10min_16mb,27,int6 mixed precision,Nan Liu,1337,13101,599.812,1.2147
+10min_16mb,18,11L MLP3x + Int6 QAT,aruniyer,1337,12329,600.04,1.1502
+10min_16mb,22,Mixed Quant + Sliding Window Eval,aquariouseworkman,1337,12395,600.044,1.1630
+10min_16mb,21,10L Int6 QAT + Zstd MLP2.6x,yahya010,1337,8319,600.042,1.1586
+10min_16mb,21,10L Int6 QAT + Zstd MLP2.6x,yahya010,3,8562,600.036,1.1586
+10min_16mb,21,10L Int6 QAT + Zstd MLP2.6x,yahya010,42,8552,600.076,1.1586
+10min_16mb,24,Sliding Window Eval,Matthew Li,1337,13450,600.028,1.1925
+10min_16mb,23,Muon WD + 10 layer,notapplica,1337,10424,599.952,1.1748
+10min_16mb,23,Muon WD + 10 layer,notapplica,42,10695,600.069,1.1748
+10min_16mb,23,Muon WD + 10 layer,notapplica,7,10491,600.073,1.1748
+10min_16mb,N/A,Training Opt Seq4096 v1,Spokane Way,1337,8394,599.921,1.20143417
+10min_16mb,N/A,Training Opt Seq4096 v1,Spokane Way,1338,9092,599.903,1.20143417
+10min_16mb,N/A,Training Opt Seq4096 v1,Spokane Way,1339,8508,599.92,1.20143417
+10min_16mb,N/A,Int6 MLP3x Sliding Window,samuellarson,1337,7199,600.031,1.1574404
+10min_16mb,19,SmearGate + OrthoInit + Muon WD,aquariouseworkman,1337,12047,599.974,1.1556
+10min_16mb,16,10L Int5-MLP + BigramHash(10240),thwu1,1337,6711,600.083,1.1428
+10min_16mb,16,10L Int5-MLP + BigramHash(10240),thwu1,2024,6713,600.034,1.1428
+10min_16mb,16,10L Int5-MLP + BigramHash(10240),thwu1,42,6709,600.037,1.1428
+10min_16mb,15,11L Efficient Partial XSA,unnir,1337,6976,600.04,1.1307
+10min_16mb,14,11L XSA4 + EMA + Int6 MLP3x,jfprincz,1337,7103,600.021,1.1271
+10min_16mb,14,11L XSA4 + EMA + Int6 MLP3x,jfprincz,1337,7103,600.021,1.1271
+10min_16mb,14,11L XSA4 + EMA + Int6 MLP3x,jfprincz,2025,7107,600.043,1.1271
+10min_16mb,14,11L XSA4 + EMA + Int6 MLP3x,jfprincz,42,7094,600.017,1.1271
+10min_16mb,17,Int6 MLP3x + SmearGate + BigramHash,Raahil Shah,1337,7379,600.075,1.1458
+10min_16mb,17,Int6 MLP3x + SmearGate + BigramHash,Raahil Shah,42,7385,600.099,1.1458
+10min_16mb,17,Int6 MLP3x + SmearGate + BigramHash,Raahil Shah,7,7393,600.101,1.1458
+10min_16mb,13,11L Partial RoPE + LN Scale + EMA + XSA4,jfprincz,2025,7051,599.986,1.1248
+10min_16mb,13,11L Partial RoPE + LN Scale + EMA + XSA4,jfprincz,1337,7063,600.099,1.1248
+10min_16mb,13,11L Partial RoPE + LN Scale + EMA + XSA4,jfprincz,2025,7051,599.986,1.1248
+10min_16mb,13,11L Partial RoPE + LN Scale + EMA + XSA4,jfprincz,42,7061,600.046,1.1248
+10min_16mb,12,11L EMA + GPTQ-lite + warmdown3500,signalrush,1337,7096,600.036,1.1228
+10min_16mb,12,11L EMA + GPTQ-lite + warmdown3500,signalrush,1337,7096,600.036,1.1228
+10min_16mb,12,11L EMA + GPTQ-lite + warmdown3500,signalrush,2024,7099,600.07,1.1228
+10min_16mb,12,11L EMA + GPTQ-lite + warmdown3500,signalrush,42,7103,600.059,1.1228
+10min_16mb,11,LeakyReLU² + Legal Score-First TTT + Parallel Muon,abaybektursun,1337,7179,600.128,1.1194
+10min_16mb,11,LeakyReLU² + Legal Score-First TTT + Parallel Muon,abaybektursun,2025,7193,600.11,1.1194
+10min_16mb,11,LeakyReLU² + Legal Score-First TTT + Parallel Muon,abaybektursun,42,7182,600.128,1.1194
+10min_16mb,20,Ternary Quantization,Ciprian-Florin Ifrim,1337,6520,599.128,1.1570
+10min_16mb,20,Ternary Quantization,Ciprian-Florin Ifrim,42,6530,599.652,1.1570
+10min_16mb,20,Ternary Quantization,Ciprian-Florin Ifrim,7,6530,599.602,1.1570
+10min_16mb,10,11L AR Self-Gen GPTQ + XSA,abaybektursun,314,6927,600.109,1.1147
+10min_16mb,10,11L AR Self-Gen GPTQ + XSA,abaybektursun,42,6922,600.058,1.1147
+10min_16mb,10,11L AR Self-Gen GPTQ + XSA,abaybektursun,999,6917,600.137,1.1147
+10min_16mb,9,Parallel Residuals + Mini Depth Recurrence,Marko Sisovic,0,6242,600.085,1.1063
+10min_16mb,9,Parallel Residuals + Mini Depth Recurrence,Marko Sisovic,0,6240,600.059,1.1063
+10min_16mb,9,Parallel Residuals + Mini Depth Recurrence,Marko Sisovic,0,6248,600.028,1.1063
+10min_16mb,8,4096-Vocab + Larger Model + High WD + Simplifications,Kevin Clark,1337,5962,590.009,1.0979
+10min_16mb,8,4096-Vocab + Larger Model + High WD + Simplifications,Kevin Clark,2025,5961,590.022,1.0979
+10min_16mb,8,4096-Vocab + Larger Model + High WD + Simplifications,Kevin Clark,42,5967,590.022,1.0979
+10min_16mb,7,MuonEq-R + Depth Recurrence + WD=0.090 + All-Int6 GPTQ,dexhunter,0,5535,590.081,1.0912
+10min_16mb,7,MuonEq-R + Depth Recurrence + WD=0.090 + All-Int6 GPTQ,dexhunter,1337,5534,590.022,1.0912
+10min_16mb,7,MuonEq-R + Depth Recurrence + WD=0.090 + All-Int6 GPTQ,dexhunter,42,5530,590.103,1.0912
+10min_16mb,6,SP4096 + Depth Recurrence + Parallel Residuals + MuonEq-R,aryanbhosale,314,5449,590.088,1.0897
+10min_16mb,6,SP4096 + Depth Recurrence + Parallel Residuals + MuonEq-R,aryanbhosale,42,5453,590.026,1.0897
+10min_16mb,6,SP4096 + Depth Recurrence + Parallel Residuals + MuonEq-R,aryanbhosale,999,5451,590.065,1.0897
+10min_16mb,5,SP8192 + GPTQ Embeddings + Depth Recurrence + SDClip,Kevin Clark,1,4988,588.138,1.0856
+10min_16mb,5,SP8192 + GPTQ Embeddings + Depth Recurrence + SDClip,Kevin Clark,1234,4989,588.024,1.0856
+10min_16mb,5,SP8192 + GPTQ Embeddings + Depth Recurrence + SDClip,Kevin Clark,1337,4992,588.041,1.0856
+10min_16mb,5,SP8192 + GPTQ Embeddings + Depth Recurrence + SDClip,Kevin Clark,2025,4989,588.097,1.0856
+10min_16mb,5,SP8192 + GPTQ Embeddings + Depth Recurrence + SDClip,Kevin Clark,42,4986,588.136,1.0856
+10min_16mb,4,SP8192 + Parallel Residuals + Hessian-Aware SDClip,Robby Sneiderman,1337,5178,588.103,1.0835
+10min_16mb,4,SP8192 + Parallel Residuals + Hessian-Aware SDClip,Robby Sneiderman,1337,5178,588.103,1.0835
+10min_16mb,4,SP8192 + Parallel Residuals + Hessian-Aware SDClip,Robby Sneiderman,3141,5182,588.016,1.0835
+10min_16mb,4,SP8192 + Parallel Residuals + Hessian-Aware SDClip,Robby Sneiderman,42,5178,588.098,1.0835
+10min_16mb,3,SP8192 + QK-Gain 5 + Legal Score-First TTT,dexhunter,0,5082,588.035,1.0828
+10min_16mb,3,SP8192 + QK-Gain 5 + Legal Score-First TTT,dexhunter,1234,5083,588.071,1.0828
+10min_16mb,3,SP8192 + QK-Gain 5 + Legal Score-First TTT,dexhunter,42,5082,588.015,1.0828
+10min_16mb,2,SP8192 + Parallel Residuals + Score-First TTT,aryanbhosale,314,5069,588.023,1.0822
+10min_16mb,2,SP8192 + Parallel Residuals + Score-First TTT,aryanbhosale,42,5068,588.042,1.0822
+10min_16mb,2,SP8192 + Parallel Residuals + Score-First TTT,aryanbhosale,999,5073,588.079,1.0822
+10min_16mb,1,SP8192 + 3-Layer Recurrence + Parallel Residuals + Legal TTT,bigbag,314,4557,588.119,1.0810
+10min_16mb,1,SP8192 + 3-Layer Recurrence + Parallel Residuals + Legal TTT,bigbag,42,4550,588.047,1.0810
+10min_16mb,1,SP8192 + 3-Layer Recurrence + Parallel Residuals + Legal TTT,bigbag,999,4555,588.014,1.0810
+non_record_16mb,Non-record,4-Hour Baseline,Will DePue,1337,329430,14400.039,1.2074
+non_record_16mb,Non-record,1 Bit Quantization,Ciprian-Florin Ifrim,42,50000,7763.355,1.1239
