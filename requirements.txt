@@ -8,3 +8,6 @@ typing-extensions==4.15.0
 datasets
 tiktoken
 sentencepiece
+brotli
+# Hopper FlashAttention 3; required by train_gpt_human.py/train_gpt_goblin.py.
+https://download.pytorch.org/whl/cu130/flash_attn_3-3.0.0-cp39-abi3-manylinux_2_28_x86_64.whl
